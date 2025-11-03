@@ -1,0 +1,24 @@
+{
+  "ShowEmptyProjects": false,
+  "SelectedGroups": [
+    "C:\\Users\\Administrator\\source\\repos\\MultiLanguageDemo\\MultiLanguageDemo\\Resources\\Language.resx"
+  ],
+  "ExpandedProjects": [
+    "C:\\Users\\Administrator\\source\\repos\\MultiLanguageDemo\\MultiLanguageDemo\\MultiLanguageDemo.csproj"
+  ],
+  "EnableSpellChecker": false,
+  "ColumnOrder": [
+    "name",
+    "file-path",
+    "file-name",
+    "type",
+    "neutral-value",
+    "neutral-comment",
+    "zh",
+    "bn"
+  ],
+  "VisibleColumnKeys": [
+    "name",
+    "neutral-value"
+  ]
+}
